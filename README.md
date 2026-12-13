@@ -8,8 +8,6 @@ I am building my experience through hands-on projects, virtual job simulations a
 
 | Project | What I worked on |
 | :--- | :--- |
-| [Customer Churn Analysis and Retention Strategy](https://github.com/AK3897/Data-Analysis-Projects/tree/main/GCI-World/Customer-Churn-Analysis) | Customer risk ranking, model evaluation and a retention pilot proposal |
-| [Credit Default Prediction](https://github.com/AK3897/Data-Analysis-Projects/tree/main/GCI-World/Credit-Default-Prediction) | Feature engineering, cross-validation and ensemble modelling |
 | [Deloitte Australia Data Analytics](https://github.com/AK3897/Data-Analysis-Projects/tree/main/Forage/Deloitte%20Australia) | Business visualization and pay equality analysis using Tableau and Excel |
 
 ## Tools I have worked with
