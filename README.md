@@ -1,7 +1,7 @@
 ![Areeba Kamal | Data Analytics, Data Science and Business Intelligence](profile-banner.svg)
 
 <p align="center">
-  <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/areeba-kamal38"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/AK3897/Data-Analysis-Projects"><img src="https://img.shields.io/badge/Portfolio-142B46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portfolio" /></a>
 </p>
 
