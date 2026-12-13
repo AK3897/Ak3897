@@ -1,4 +1,4 @@
-# Hi, I'm AK
+# Hi, I'm Areeba Kamal
 
 I am a Software Engineering graduate with an interest in data analytics, data science and business intelligence. I enjoy exploring data, finding patterns and turning my findings into practical recommendations.
 
