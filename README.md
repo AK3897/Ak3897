@@ -1,3 +1,5 @@
+![Areeba Kamal, Data Analytics and Data Science](profile-banner.svg)
+
 # Hi, I'm Areeba Kamal
 
 **Data Analytics | Data Science | Business Intelligence**
