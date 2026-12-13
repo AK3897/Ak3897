@@ -1,26 +1,32 @@
 # Hi, I'm Areeba Kamal
 
-I am a Software Engineering graduate with an interest in data analytics, data science and business intelligence. I enjoy exploring data, finding patterns and turning my findings into practical recommendations.
+**Data Analytics | Data Science | Business Intelligence**
 
-I am building my experience through hands-on projects, virtual job simulations and my participation in GCI World.
+I am a Software Engineering graduate interested in using data to solve business problems. My projects focus on exploratory analysis, data visualization, predictive modelling and practical business recommendations.
 
 ## Featured projects
 
-| Project | What I worked on |
+| Project | Business focus | Tools |
+| :--- | :--- | :--- |
+| [Customer Churn Analysis and Retention Strategy](https://github.com/AK3897/Data-Analysis-Projects/tree/main/GCI-World/Customer-Churn-Analysis) | Customer risk ranking and retention planning | Python, pandas, scikit-learn |
+| [Credit Default Prediction](https://github.com/AK3897/Data-Analysis-Projects/tree/main/GCI-World/Credit-Default-Prediction) | Classification, feature engineering and model evaluation | CatBoost, XGBoost, LightGBM |
+| [Deloitte Australia Data Analytics](https://github.com/AK3897/Data-Analysis-Projects/tree/main/Forage/Deloitte%20Australia) | Manufacturing downtime and pay equality | Tableau, Excel |
+
+## Technical toolkit
+
+| Area | Tools I have worked with |
 | :--- | :--- |
-| [Customer Churn Analysis and Retention Strategy](https://github.com/AK3897/Data-Analysis-Projects/tree/main/GCI-World/Customer-Churn-Analysis) | Customer risk ranking, model evaluation and a retention pilot proposal |
-| [Credit Default Prediction](https://github.com/AK3897/Data-Analysis-Projects/tree/main/GCI-World/Credit-Default-Prediction) | Feature engineering, cross-validation and ensemble modelling |
-| [Deloitte Australia Data Analytics](https://github.com/AK3897/Data-Analysis-Projects/tree/main/Forage/Deloitte%20Australia) | Business visualization and pay equality analysis using Tableau and Excel |
+| Data preparation and analysis | Python, pandas, NumPy, Excel |
+| Visualization | Tableau, Matplotlib, Seaborn |
+| Predictive modelling | scikit-learn, CatBoost, XGBoost, LightGBM |
+| Development | Jupyter Notebook, GitHub |
 
-## Tools I have worked with
+## What I am working on
 
-- Python, pandas and NumPy
-- Matplotlib, Seaborn and Tableau
-- Microsoft Excel and Jupyter Notebook
-- scikit-learn, CatBoost, XGBoost and LightGBM
+I am continuing my practical learning in SQL, business intelligence and forecasting. My current portfolio includes coursework and virtual job simulations, with independent case studies in development.
 
-## My portfolio
+## Explore my work
 
-[Explore my data analytics and data science projects](https://github.com/AK3897/Data-Analysis-Projects)
+[Data Analytics Portfolio](https://github.com/AK3897/Data-Analysis-Projects)
 
-I am interested in opportunities in data analytics, business analysis and data science where I can continue learning and contribute to solving real business problems.
+I am interested in entry-level opportunities in data analytics, business analysis and data science.
